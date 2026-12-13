@@ -3,352 +3,47 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JC UP STORE</title>
+<meta name="theme-color" content="#080b20">
+<title>Star Shopping | Descubra seu próximo favorito</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Inter:wght@300;400;600&display=swap');
-
-*{margin:0;padding:0;box-sizing:border-box}
-
-body{
-  font-family:'Inter',sans-serif;
-  background:
-    radial-gradient(circle at top,#111,#000 70%);
-  color:#fff;
-}
-
-/* ---------- HEADER ---------- */
-header{
-  background:rgba(10,10,10,.85);
-  backdrop-filter:blur(12px);
-  padding:20px;
-  text-align:center;
-  position:sticky;
-  top:0;
-  z-index:100;
-  border-bottom:1px solid rgba(255,122,0,.4);
-}
-
-header h1{
-  font-family:'Orbitron',sans-serif;
-  color:#ff7a00;
-  font-size:36px;
-  letter-spacing:4px;
-  text-shadow:0 0 15px rgba(255,122,0,.6);
-}
-
-/* ---------- NAV ---------- */
-nav{margin-top:10px}
-
-nav button{
-  background:none;
-  border:none;
-  color:#fff;
-  margin:0 12px;
-  font-weight:600;
-  font-size:16px;
-  cursor:pointer;
-  position:relative;
-}
-
-nav button::after{
-  content:'';
-  position:absolute;
-  left:0;
-  bottom:-6px;
-  width:0;
-  height:2px;
-  background:#ff7a00;
-  transition:.3s;
-}
-
-nav button:hover::after,
-nav button.active::after{
-  width:100%;
-}
-
-/* ---------- BANNER ---------- */
-.banner{
-  background:
-    linear-gradient(135deg,rgba(255,122,0,.2),rgba(0,0,0,.9));
-  padding:90px 20px;
-  text-align:center;
-  border-bottom:1px solid rgba(255,122,0,.3);
-}
-
-.banner h2{
-  font-size:40px;
-  margin-bottom:10px;
-  text-shadow:0 0 20px rgba(0,0,0,.9);
-}
-
-.banner p{
-  font-size:18px;
-  opacity:.95;
-}
-
-/* ---------- SECTIONS ---------- */
-.section{
-  display:none;
-  padding:70px 20px;
-  max-width:1100px;
-  margin:auto;
-}
-
-.section.active{display:block}
-
-.section h2{
-  color:#ff7a00;
-  text-align:center;
-  margin-bottom:35px;
-  font-family:'Orbitron',sans-serif;
-  text-shadow:0 0 12px rgba(255,122,0,.5);
-}
-
-/* ---------- CARDS ---------- */
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-  gap:24px;
-}
-
-.card{
-  background:rgba(15,15,15,.9);
-  backdrop-filter:blur(10px);
-  border:1px solid rgba(255,122,0,.6);
-  border-radius:16px;
-  padding:25px;
-  transition:.35s;
-  box-shadow:0 0 20px rgba(0,0,0,.7);
-}
-
-.card:hover{
-  transform:translateY(-6px);
-  box-shadow:0 0 30px rgba(255,122,0,.7);
-}
-
-/* ---------- LIST ---------- */
-.list{
-  display:flex;
-  flex-direction:column;
-  gap:22px;
-  max-width:600px;
-  margin:auto;
-}
-
-/* ---------- WHATSAPP ---------- */
-.whatsapp{
-  position:fixed;
-  bottom:20px;
-  right:20px;
-  background:#25d366;
-  color:#000;
-  padding:15px 20px;
-  border-radius:40px;
-  font-weight:bold;
-  text-decoration:none;
-  box-shadow:0 0 20px rgba(37,211,102,.8);
-  z-index:1000;
-  transition:.3s;
-}
-
-.whatsapp:hover{
-  transform:scale(1.08);
-}
-
-/* ---------- FOOTER ---------- */
-footer{
-  background:#111;
-  text-align:center;
-  padding:18px;
-  margin-top:40px;
-  font-size:14px;
-  border-top:1px solid rgba(255,122,0,.4);
-}
-
-/* ---------- MOBILE ---------- */
-@media (max-width:768px){
-  header h1{font-size:26px}
-  nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-  nav button{font-size:14px}
-  .banner{padding:50px 15px}
-  .banner h2{font-size:26px}
-  .section{padding:40px 15px}
-  .whatsapp{
-    padding:12px 16px;
-    font-size:14px;
-    bottom:10px;
-    right:10px;
-  }
-}
+:root{--bg:#080b20;--panel:#111735;--panel2:#151e43;--text:#f7f7ff;--muted:#aab2d3;--purple:#9b78ff;--cyan:#55d8ff;--line:rgba(185,190,255,.15)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#24205a 0,transparent 34%),radial-gradient(ellipse at 90% 20%,#102b56 0,transparent 28%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+button,input{font:inherit}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.top{border-bottom:1px solid var(--line);background:rgba(7,10,29,.76);backdrop-filter:blur(14px);position:sticky;top:0;z-index:10}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:white;font-weight:900;letter-spacing:1.2px;font-size:19px}.logo{width:39px;height:39px;border-radius:13px;background:linear-gradient(140deg,#a47aff,#4ecfff);display:grid;place-items:center;color:#080b20;font-size:22px;box-shadow:0 0 25px #8c72ff66}.links{display:flex;gap:25px}.links a{color:var(--muted);text-decoration:none;font-size:14px}.links a:hover{color:white}.cartbtn,.primary,.secondary{border:0;border-radius:12px;padding:12px 17px;font-weight:750;cursor:pointer}.cartbtn{background:#202a54;color:white;border:1px solid var(--line)}.hero{padding:72px 0 55px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px;min-height:440px}.eyebrow{color:#a997ff;text-transform:uppercase;letter-spacing:2.5px;font-size:11px;font-weight:800}.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-2px;margin:16px 0}.gradient{background:linear-gradient(90deg,#fff,#bca8ff 50%,#69dfff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:560px;color:var(--muted);font-size:17px;line-height:1.7}.primary{background:linear-gradient(110deg,#9a76ff,#5ccfff);color:#080b20;box-shadow:0 9px 28px #816bff3b}.secondary{background:#20294e;color:white;border:1px solid var(--line);margin-left:8px}.hero-art{height:300px;border:1px solid #9d8aff40;border-radius:28px;background:radial-gradient(circle at 50% 45%,#6047b8 0,#302b75 23%,#101a43 53%,#0a102a 76%);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 20px 70px #0006}.planet{width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#e6d8ff,#a58aff 24%,#5948b9 57%,#24265e 78%);box-shadow:inset -22px -20px 35px #080b20aa,0 0 55px #9b78ff99;position:relative}.planet:after{content:"";position:absolute;width:270px;height:70px;border:9px solid #b4a0ff;opacity:.65;border-radius:50%;transform:rotate(-23deg);left:-42px;top:62px;box-shadow:0 0 18px #65dfff}.star{position:absolute;color:#fff;text-shadow:0 0 12px #fff}.s1{top:18%;left:20%}.s2{right:18%;top:25%;font-size:23px}.s3{left:25%;bottom:18%;font-size:12px}.s4{right:24%;bottom:18%;font-size:12px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:5px 0 55px}.trust div{background:#ffffff08;border:1px solid var(--line);border-radius:15px;padding:16px;text-align:center;color:var(--muted);font-size:13px}.trust b{display:block;color:white;font-size:14px;margin-bottom:5px}
+.section{padding:24px 0 65px}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:23px}.section h2{font-size:30px;margin:8px 0}.sectionhead p{color:var(--muted);margin:0}.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}.search{flex:1;min-width:210px;background:#101735;border:1px solid var(--line);border-radius:12px;padding:13px 15px;color:white;outline:none}.search:focus{border-color:#9b78ff}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:#101735;color:var(--muted);padding:10px 14px;border-radius:999px;cursor:pointer}.filter.active{background:#8e72f2;color:#080b20;border-color:transparent;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.product{background:linear-gradient(160deg,#171f45,#10162f);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.2s}.product:hover{transform:translateY(-4px);border-color:#9b78ff80}.photo{height:175px;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#3c397c,#172044 68%,#111832);font-size:64px;position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}.tag{position:absolute;top:12px;left:12px;background:#9b78ff;color:#090d24;border-radius:99px;padding:5px 9px;font-size:10px;font-weight:900;text-transform:uppercase}.pinfo{padding:15px}.category{font-size:10px;color:#a997ff;text-transform:uppercase;letter-spacing:1px;font-weight:800}.pinfo h3{font-size:15px;margin:7px 0 8px;min-height:38px}.desc{color:var(--muted);font-size:12px;min-height:32px;line-height:1.45}.price{font-size:20px;font-weight:900;margin:12px 0}.old{color:#8991b3;font-size:12px;text-decoration:line-through;font-weight:500;margin-left:6px}.add{width:100%;background:#252f5d;color:white;border:1px solid #49558c;border-radius:10px;padding:10px;cursor:pointer;font-weight:750}.add:hover{background:#8d70ed;color:#090d24}
+.empty{grid-column:1/-1;text-align:center;padding:45px;color:var(--muted);border:1px dashed var(--line);border-radius:16px}.banner{margin:0 0 70px;padding:30px;border-radius:22px;background:linear-gradient(110deg,#33266f,#173d68);border:1px solid #b4a0ff40;display:flex;align-items:center;justify-content:space-between;gap:20px}.banner h2{margin:0 0 7px}.banner p{margin:0;color:#d0d5ef}.footer{border-top:1px solid var(--line);padding:30px 0 38px;color:var(--muted);font-size:13px}.footrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.modalbg{position:fixed;inset:0;background:#02040dcc;z-index:20;display:none;justify-content:flex-end}.modalbg.open{display:flex}.drawer{width:min(440px,100%);height:100%;background:#0e1532;border-left:1px solid var(--line);padding:24px;overflow:auto}.drawerhead{display:flex;justify-content:space-between;align-items:center}.close{background:#20294e;color:white;border:1px solid var(--line);border-radius:9px;padding:8px 12px;cursor:pointer}.cartitem{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}.qty{display:flex;align-items:center;gap:8px;color:var(--muted)}.qty button{background:#26315d;color:white;border:0;border-radius:6px;padding:3px 8px;cursor:pointer}.total{display:flex;justify-content:space-between;font-size:19px;font-weight:900;margin:22px 0}.checkout{width:100%;padding:14px;background:#4ed69b;color:#071a18;border:0;border-radius:12px;font-weight:900;cursor:pointer}.note{font-size:11px;color:#8e98bb;line-height:1.5;margin-top:12px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{height:245px}.grid{grid-template-columns:repeat(2,1fr)}.links{display:none}}
+@media(max-width:520px){.wrap{padding:0 15px}.nav{height:66px}.brand{font-size:16px}.hero{padding:43px 0 35px}.hero h1{font-size:43px}.hero p{font-size:15px}.trust{grid-template-columns:1fr;margin-bottom:35px}.section h2{font-size:25px}.grid{gap:10px}.photo{height:135px;font-size:51px}.pinfo{padding:11px}.pinfo h3{font-size:13px}.desc{font-size:11px}.price{font-size:17px}.banner{align-items:flex-start;flex-direction:column;padding:23px}}
 </style>
 </head>
 <body>
-
-<a class="whatsapp" href="https://wa.me/554891817190" target="_blank">💬 WhatsApp</a>
-
-<header>
-<h1><span style="letter-spacing:3px;">JC</span> <span style="color:#fff;">UP</span> <span style="letter-spacing:3px;">STORE</span></h1>
-<nav>
-<button onclick="showPage('home')">Home</button>
-<button onclick="showPage('assistencia')">Assistência</button>
-<button onclick="showPage('acessorios')">Acessórios</button>
-<button onclick="showPage('contato')">Contato</button>
-</nav>
-</header>
-
-<section id="home" class="section active">
-<div class="banner">
-<h2>Assistência Técnica & Loja de Celulares</h2>
-<p>Conserto profissional • Vendas • Acessórios premium</p>
-</div>
-
-<div style="max-width:1100px;margin:50px auto;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:30px;flex-wrap:wrap;">
-
-<div style="border:2px solid #ff7a00;border-radius:18px;padding:15px;display:flex;justify-content:center;">
-  <div style="width:260px;height:460px;border-radius:14px;overflow:hidden;position:relative;cursor:pointer" id="videoBox">
-  <iframe
-    id="ytVideo"
-    width="100%"
-    height="100%"
-    src="https://www.youtube.com/embed/jTjXJ9xt-kc?playsinline=1&mute=1&controls=1&rel=0"
-    frameborder="0"
-    allow="autoplay; encrypted-media"
-    allowfullscreen>
-  </iframe>
-
-  <!-- Overlay de clique -->
-  <div id="videoOverlay" style="
-    position:absolute;
-    inset:0;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    background:rgba(0,0,0,.4);
-    color:#fff;
-    font-size:14px;
-    font-weight:bold;
-    text-align:center;
-  ">
-    🔊 Toq ue para ativar o som
-  </div
-  </div> <style="font-size:16px;line-height:1.4">🎬 Vídeo de apresentação</p>
-    <p style="font-size:14px;color:#ccc;margin-top:10px">O Google Drive bloqueia reprodução direta nesta prévia.<br>Ao publicar o site, o vídeo funcionará normalmente.</p>
-    <a href="https://drive.google.com/file/d/1gvu9MrY2KRfezkbKODYBYRs4Xj6rR7tS/view" target="_blank" style="display:inline-block;margin-top:15px;color:#ff7a00;font-weight:bold;text-decoration:none">▶ Assistir vídeo</a>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="#"><span class="logo">✦</span> STAR SHOPPING</a>
+<nav class="links"><a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#sobre">Sobre a loja</a></nav>
+<button class="cartbtn" onclick="openCart()">🛒 Carrinho <span id="cartCount">0</span></button>
+</div></header>
+<main>
+<section class="wrap hero" id="inicio">
+<div><div class="eyebrow">✦ Uma galáxia de possibilidades</div><h1>Encontre tudo.<br><span class="gradient">Em um só universo.</span></h1><p>Novidades, praticidade e ofertas especiais em um só lugar. Explore nossa seleção de produtos e descubra seu próximo favorito.</p><a href="#produtos"><button class="primary">Explorar produtos&nbsp; →</button></a><a href="#sobre"><button class="secondary">Conheça a loja</button></a></div>
+<div class="hero-art" aria-label="Ilustração de planeta em uma galáxia"><span class="star s1">✦</span><span class="star s2">✧</span><span class="star s3">✦</span><span class="star s4">✧</span><div class="planet"></div></div>
+</section>
+<div class="wrap trust"><div><b>✧ Variedade para você</b>Produtos para diferentes momentos</div><div><b>◈ Compra prática</b>Escolha seus produtos com facilidade</div><div><b>♡ Atendimento próximo</b>Fale com a nossa equipe</div></div>
+<section class="wrap section" id="produtos">
+<div class="sectionhead"><div><div class="eyebrow">Sua próxima descoberta</div><h2>Produtos em destaque</h2><p>Uma seleção para começar sua jornada.</p></div></div>
+<div class="tools"><input class="search" id="search" placeholder="Buscar produtos..." oninput="renderProducts()"><div class="filters" id="filters"></div></div>
+<div class="grid" id="productGrid"></div>
+</section>
+<section class="wrap banner"><div><h2>Seu próximo achado está aqui ✨</h2><p>Explore as novidades da Star Shopping.</p></div><a href="#produtos"><button class="primary">Ver vitrine →</button></a></section>
+<section class="wrap section" id="sobre"><div class="eyebrow">Muito prazer, somos a Star Shopping</div><h2>Um universo de escolhas.</h2><p style="max-width:720px;color:var(--muted);line-height:1.8">A Star Shopping nasceu para reunir variedade e praticidade em uma experiência de compra agradável. Nosso objetivo é ajudar você a encontrar produtos interessantes com facilidade. Estamos preparando novidades para deixar sua experiência cada vez melhor.</p></section>
+</main>
+<footer class="footer"><div class="wrap footrow"><div><b style="color:white">✦ STAR SHOPPING</b><br>Explore. Descubra. Aproveite.</div><div>© <span id="year"></span> Star Shopping. Todos os direitos reservados.</div></div></footer>
+<div class="modalbg" id="cartModal" onclick="if(event.target===this)closeCart()"><aside class="drawer"><div class="drawerhead"><h2>Seu carrinho</h2><button class="close" onclick="closeCart()">Fechar ✕</button></div><div id="cartItems"></div><div class="total"><span>Total</span><span id="cartTotal">R$ 0,00</span></div><button class="checkout" onclick="checkout()">Finalizar pelo WhatsApp</button><p class="note">Demonstração: os produtos e preços desta vitrine são exemplos editáveis. Configure o WhatsApp e substitua os itens antes de publicar a loja para vendas reais.</p></aside></div>
 <script>
-let somAtivado = false;
-
-document.getElementById('videoBox').addEventListener('click', function () {
-  if (somAtivado) return;
-
-  const iframe = document.getElementById('ytVideo');
-  const srcAtual = iframe.src;
-
-  iframe.src = srcAtual.replace('mute=1', 'mute=0');
-
-  document.getElementById('videoOverlay').style.display = 'none';
-  somAtivado = true;
-});
-</script>
-  </div>
-</div>
-  </div>
-</div>
-
-<div style="max-width:600px; margin:40px auto; text-align:center;">
-    <h3 style="color:#ff7a00; font-size:26px; margin-bottom:15px;">Especialistas em celulares</h3>
-    <p style="font-size:17px; line-height:1.6;">
-      Troca de tela, bateria, conectores, venda de aparelhos e acessórios. Atendimento rápido, garantia e preço justo.
-</div>
-
-<h2 style="text-align:center; margin-top:60px;">📍 Nossas Lojas</h2>
-<div class="grid" style="
-  margin-top:30px; 
-  display:grid; 
-  grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); 
-  gap:20px;
-">
-
-<!-- Loja 1 ajustada um pouco mais para cima -->
-<div class="card" style="padding:0; border-radius:10px; overflow:hidden;">
-  <img src="https://i.ibb.co/zHP7NySK/IMG-20260130-WA0055.jpg" 
-       alt="Loja 1" 
-       style="width:100%; aspect-ratio:4/3; object-fit:cover; object-position:50% 35%; display:block;">
-  <div style="padding:12px; text-align:center;">
-    <h3 style="margin-bottom:6px; color:#ff7a00;">Loja 1</h3>
-    <p style="font-size:14px; color:#fff; margin-bottom:4px;">Rua Vereador Osvaldo de Oliveira, 4125 - Centro, Palhoça</p>
-    <p style="font-size:12px; color:#ccc; margin-top:2px;">📍 Segunda loja dentro do Mercado Koch</p>
-  </div>
-</div>
-
-  <!-- Loja 2 (mais baixo) -->
-  <div class="card" style="padding:0; border-radius:10px; overflow:hidden;">
-    <img src="https://i.ibb.co/PLACEHOLDER.jpg" 
-         alt="Loja 2" 
-         style="width:100%; aspect-ratio:4/3; object-fit:cover; object-position:20% 40%; display:block;">
-    <div style="padding:12px; text-align:center;">
-      <h3 style="margin-bottom:6px; color:#ff7a00;">Loja 2</h3>
-      <p style="font-size:14px; color:#fff; margin-bottom:4px;">Rua João Ambrósio da Silva, 333 – Ipiranga</p>
-    </div>
-  </div>
-
-<!-- Loja 3 focada só na faixa -->
-<div class="card" style="padding:0; border-radius:10px; overflow:hidden;">
-  <img src="https://i.ibb.co/Zp30RdXj/IMG-20260130-WA0045.jpg" 
-       alt="Loja 3" 
-       style="width:100%; aspect-ratio:4/3; object-fit:cover; object-position:50% 50%; display:block;">
-  <div style="padding:12px; text-align:center;">
-    <h3 style="margin-bottom:6px; color:#ff7a00;">Loja 3</h3>
-    <p style="font-size:14px; color:#fff; margin-bottom:4px;">Rua Caetano Silveira de Matos, 2620 - Centro, Palhoça</p>
-  </div>
-</div>
-
-
- 
-  <!-- Loja 4 -->
-  <div class="card" style="padding:0; border-radius:10px; overflow:hidden;">
-    <img src="https://i.ibb.co/dy5xn6G/IMG-20260130-WA0041.jpg" 
-         alt="Loja 4" 
-         style="width:100%; aspect-ratio:4/3; object-fit:cover; object-position:50% 60%; display:block;">
-    <div style="padding:12px; text-align:center;">
-      <h3 style="margin-bottom:6px; color:#ff7a00;">Loja 4</h3>
-      <p style="font-size:14px; color:#fff; margin-bottom:4px;">R. Antônio Jovita Duarte, 87 - Forquilhinhas</p>
-      <p style="font-size:12px; color:#ccc;">📍 Loja dentro do Mercado Bistek</p>
-    </div>
-  </div>
-
-<!-- Loja 5 focada na faixa JC UP STORE - subida máxima -->
-<div class="card" style="padding:0; border-radius:10px; overflow:hidden;">
-  <img src="https://i.ibb.co/cVQ8wwC/IMG-20260130-WA0040.jpg" 
-       alt="Loja 5" 
-       style="width:100%; aspect-ratio:4/3; object-fit:cover; object-position:50% 30%; display:block;">
-  <div style="padding:12px; text-align:center;">
-    <h3 style="margin-bottom:6px; color:#ff7a00;">Loja 5</h3>
-    <p style="font-size:14px; color:#fff; margin-bottom:4px;">Rua João Motta Espezim, 1355 - Saco dos Limões</p>
-  </div>
-</div>
-
-</div>
-</div>
-
-</div>
-
-</div>
-</section>
-
-<section id="assistencia" class="section">
-<h2>🔧 Assistência Técnica</h2>
-<div class="list">
-  <div class="card"><h3>iPhone</h3><p>Troca de bateria: a partir de R$ 180</p></div>
-  <div class="card"><h3>Samsung</h3><p>Troca de bateria: a partir de R$ 150</p></div>
-  <div class="card"><h3>Xiaomi</h3><p>Troca de bateria: a partir de R$ 140</p></div>
-  <div class="card"><h3>Motorola</h3><p>Troca de bateria: a partir de R$ 130</p></div>
-</div>
-</section>
-
-<section id="acessorios" class="section">
-<h2>🛍️ Acessórios</h2>
-<div class="list">
-  <div class="card"><h3>Capinhas</h3><p>A partir de R$ 25,00</p></div>
+const products=[
+{id:11,name:"Árvore de Natal 50 Ramos 60cm",cat:"Casa e lifestyle",price:45.00,old:51.75,image:"data:image/png;base64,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</h3><p>A partir de R$ 25,00</p></div>
   <div class="card"><h3>Películas</h3><p>A partir de R$ 20,00</p></div>
   <div class="card"><h3>Carregadores</h3><p>A partir de R$ 40,00</p></div>
 </div>
